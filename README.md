@@ -6,8 +6,8 @@
 
 I'm **Hai Dang**, a **Fullstack JavaScript Developer** with **1 year of hands-on experience in TypeScript Frontend development**, focused on building scalable, high-performance web applications with clean architecture and responsive UI.
 
-- 🔭 Currently working on: **Fullstack Web Applications (Next.js & NestJS)**
-- 🌱 Deepening my knowledge in: **System Architecture, Database Optimization & Japanese (JLPT N3)**
+- 🔭 Currently working on: **Fullstack Web Applications**
+- 🌱 Currently learning: **Backend Development (NestJS, Prisma, PostgreSQL)**
 - 💬 Ask me about: **TypeScript, Angular, React/Next.js, NestJS, Express, RESTful APIs**
 - 📫 Reach me at: **[tohaidang161@gmail.com](mailto:tohaidang161@gmail.com)**
 
